@@ -1,1 +1,46 @@
 
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>康文昌的在线HTML 教学小工具</title>
+    <style>  
+      body {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div style="
+    background-color: #00FFFF;
+    text-align: center;
+    padding: 40px;
+    ">
+      <img src="https://i.imgs.ovh/2026/11/08/1a9e189b05d43cea055c257000543746.jpg" alt=“神人水长” 
+      width="125px"
+      height="145px"
+
+      >
+    </div>
+    <div style="text-align: center;
+      max-width:  700px;
+      margin: 90px auto;
+      padding:12px;
+      line-height:1.7A;
+      background-color:tea
+    ">
+     
+    </div>    
+    <div style="
+    background-color: #00FFFF;
+    text-align: center;
+    padding: 40px;
+    font-size:12px
+    ">
+    <p>水长刷怪点</p>
+    <a href="">友情链接</a>
+    </div>
+  
+  </body>
+</html>
